@@ -1,0 +1,11 @@
+* {
+  font-family: "Quicksand", sans-serif;
+  font-weight: 400; 
+  font-style: normal;
+  font-optical-sizing: auto;
+}
+
+.introduction-text {
+  font-size: 1.25rem;
+  font-weight: 300;
+}

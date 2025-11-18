@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netlify-Bongabong</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+	<link rel="stylesheet" type="text/css" href="index.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#">Peter Jayson Bongabong</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#Introduction">Intro</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Questionaire">Questions</a></li>
+          <li class="nav-item"><a class="nav-link" href="#Technical Examples">Tech Examples</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+<!-- Introduction -->
+    <div id="Introduction" class="container d-flex justify-content-center align-items-center mt-5 bg-light">
+        <div class="text-center p-4">
+            <h1 class="display-4">Hi! I'm <strong>Peter Jayson</strong></h1>
+            <p class="introduction-text">
+                This site showcases my finished assessment for the Web Development Tech Support position. Included are my answers to all assessment questions, as well as technical examples highlighting redirects and serverless function implementations.
+            </p>
+        </div>
+    </div>
+
+<!-- Questionaire -->
+<div id="Questionaire" class="container mt-5 mb-5">
+    <h2 class="text-center mb-5">Assessment Questionnaire 📝</h2>
+
+    <div class="accordion" id="assessmentQnA">
+        
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q1Collapse" aria-expanded="false">
+                    <strong>1. Talk about how you made your site and why you chose the tools you did. Briefly explain one challenge you experienced in setting up this site and how you overcame it.</strong>
+                </button>
+            </h3>
+            <div id="q1Collapse" class="accordion-collapse collapse" data-bs-parent="#assessmentQnA">
+                <div class="accordion-body">
+                    <p>
+                        I built this site using plain HTML, CSS, and Bootstrap 5. I chose these tools because they let me keep things simple and straightforward. Bootstrap gave me a clean, responsive layout right away, and the Accordion component made it easy to present the Q and A sections without overcomplicating the structure.
+                    </p>
+                    <p class="mb-0">
+                        A challenge I ran into was getting my own CSS to work smoothly with Bootstrap’s built-in styles. Some spacing adjustments were being overridden, which made parts of the layout behave unpredictably. I solved it by simplifying my custom CSS and only adding styles where they were truly needed. Keeping the code minimal made everything easier to manage and kept the layout consistent."
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q2Collapse" aria-expanded="false">
+                    <strong>2. What did you think of our service during the time you used it? Provide some constructive criticism or some features that impressed you.</strong>
+                </button>
+            </h3>
+            <div id="q2Collapse" class="accordion-collapse collapse" data-bs-parent="#assessmentQnA">
+                <div class="accordion-body">
+                    <p>
+                        I&apos;ve always had a good experience using Netlify. The workflow is smooth, deployments are quick, and setting up a project never feels complicated. The automatic previews for pull requests are one of the features that impressed me the most because they make collaboration and testing so much easier. I also appreciate how simple it is to connect a repository and push changes without extra setup.
+                    </p>
+                    <p class="mb-0">
+                        If I were to offer one piece of constructive feedback, it would be around the clarity of some configuration logs. When something fails during deployment, the message can sometimes feel a bit too brief, so having clearer hints or suggestions in those moments would help. Aside from that, the overall experience has been reliable and easy to work with.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q3Collapse" aria-expanded="false">
+                    <strong>3. Rank your 5 favorite and 5 least favorite activities from this list.</strong>
+                </button>
+            </h3>
+            <div id="q3Collapse" class="accordion-collapse collapse" data-bs-parent="#assessmentQnA">
+                <div class="accordion-body">
+                    <div class="row">
+                        <div class="col-md-6 mb-3 mb-md-0">
+                            <h4 class="h5 text-success mb-2">✅ Favorite Activities</h4>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">Develop a code example to share with a customer</li>
+                                <li class="list-group-item">Write and maintain Support Guides for our product</li>
+                                <li class="list-group-item">Submit bug reports and potentially bug fixes</li>
+                                <li class="list-group-item">Work with the development team to help design a new feature based on feedback from customers</li>
+                                <li class="list-group-item">Dig through server logs to troubleshoot a customer's website behavior</li>
+                            </ul>
+                        </div>
+                        <div class="col-md-6">
+                            <h4 class="h5 text-danger mb-2">❌ Least Favorite Activities</h4>
+                            <ul class="list-group list-group-flush">
+                                <li class="list-group-item">Respond to 20+ support requests via email every day</li>
+                                <li class="list-group-item">Respond to Netlify customers on Twitter</li>
+                                <li class="list-group-item">Engage multiple users at once via chat to answer their questions and troubleshoot problems</li>
+                                <li class="list-group-item">Help manage communications during a service outage</li>
+                                <li class="list-group-item">Work with prospective customers to explain our service and the pricing model</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q4Collapse" aria-expanded="false">
+                    <strong>4. Provide a link to documentation for a technical/developer-focused product, which you think are well done, and explain why you think they are well done.</strong>
+                </button>
+            </h3>
+            <div id="q4Collapse" class="accordion-collapse collapse" data-bs-parent="#assessmentQnA">
+                <div class="accordion-body">
+                    
+                    <p class="mb-2">
+                        I chose the GitHub REST API Documentation.
+                        <a href="https://docs.github.com/en/rest" target="_blank" class="fw-bold">
+                            View GitHub Docs <i class="bi bi-box-arrow-up-right"></i>
+                        </a>
+                    </p>
+
+                    <h4 class="h5 mt-3 mb-2">🏆 Why it&apos;s well done:</h4>
+                    
+                    <ul class="list-group list-group-flush">
+                        <li class="list-group-item">
+                            <span class="fw-bold">Clear Structure & Onboarding:</span> Their “Getting started” guide walks you through how to make your first request — with curl, GitHub CLI, or JavaScript.
+                        </li>
+                        <li class="list-group-item">
+                            <span class="fw-bold">Organized Guides for Real-World Use:</span> They provide guides for common tasks (authentication, scripting, working with issues, deployments, checks, etc.), which helps you go from concept to application.
+                        </li>
+                        <li class="list-group-item">
+                            <span class="fw-bold">Good Use of OpenAPI:</span> GitHub publishes their API spec in OpenAPI format, which means it&apos;s both human- and machine-readable.
+                        </li>
+                        <li class="list-group-item">
+                            <span class="fw-bold">Example-Rich Reference:</span> For every endpoint they show the HTTP method, path, required parameters, and sample request/response.
+                        </li>
+                        <li class="list-group-item">
+                            <span class="fw-bold">Responsive and Readable Design:</span> GitHub uses a three-column layout in their docs: one column for navigation, one for parameter definitions, and a sticky right-hand column for real example requests and responses.
+                        </li>
+                        <li class="list-group-item">
+                            <span class="fw-bold">Open-Source Documentation:</span> Their documentation is in a public GitHub repo (github/docs), meaning the community can contribute, which also helps with transparency.
+                        </li>
+                    </ul>
+                    
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q5Collapse" aria-expanded="false">
+                    <strong>5. Explain, in a couple of paragraphs, what you think are two major challenges around DNS configuration for less-technical customers hosting websites.</strong>
+                </button>
+            </h3>
+            <div id="q5Collapse" class="accordion-collapse collapse" data-bs-parent="#assessmentQnA">
+                <div class="accordion-body">
+                   <p>
+                    <span class="fw-bold">Third-party service integration</span> can be a major challenge for less-technical users because deploying a website through platforms like Netlify, Cloudflare, or Vercel often requires very specific DNS entries. These services usually provide custom records — for example, CNAMEs for pointing a domain to their servers or TXT records for domain verification. Even a small mistake, like a missing dot or an incorrect subdomain, can prevent the site from resolving properly. For someone unfamiliar with DNS concepts, it can be difficult to know exactly where to add these records, how to format them, or how to verify that the changes are working. Additionally, each service may have slightly different instructions, which adds another layer of complexity and potential for error.
+                </p>
+
+                <p class="mb-0">
+                    <span class="fw-bold">Managing subdomains</span> is another common hurdle, especially when users want to run multiple environments or applications under the same domain, such as staging sites, blogs, or marketing pages. Each subdomain requires its own DNS entry, and pointing it to the correct server or service can be tricky. A misconfigured subdomain can lead to broken links, inaccessible applications, or even conflicts with the main site’s DNS. For non-technical users, understanding the difference between a root domain and subdomain, and knowing which type of record to use for each, can be confusing. Mistakes here can cause significant delays in deploying updates or launching new features.
+                </p>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q6Collapse" aria-expanded="false">
+                    <strong>6. A customer writes in to Support saying simply that their “site won’t build”. You have access to their build logs, and there you see this error: Build failed due to a user error: Build script returned non-zero exit code: 2. You have no more information than this and the site’s source repository is private so you cannot test the build yourself. How would you troubleshoot this issue? What steps would you take? Also, please compose your best customer-facing first response.</strong>
+                </button>
+            </h3>
+            <div id="q6Collapse" class="accordion-collapse collapse" data-bs-parent="#assessmentQnA">
+                <div class="accordion-body">
+                    <div class="Troubleshooting-and-Response">
+                        <h3>🛠️ Troubleshooting Steps</h3>
+
+                        <p>The core challenge is the <strong>non-zero exit code: 2</strong> with no other immediate context, coupled with a <strong>private repository</strong>. Exit code 2 usually means the build process itself failed, often due to a script or command not executing correctly.</p>
+
+                        <!-- Step 1 -->
+                        <p><strong>1. Review Available Logs Meticulously:</strong></p>
+                        <ul>
+                            <li><strong>Focus on Preceding Lines:</strong> Look for any lines <strong>immediately before</strong> the "non-zero exit code: 2" error. Even generic logs often contain the failing command (e.g., <code>npm run build</code>) and any output from that command.</li>
+                            <li><strong>Search for Keywords:</strong> Check for words like <strong>`error`</strong>, <strong>`fail`</strong>, <strong>`missing`</strong>, or <strong>`dependency`</strong>.</li>
+                        </ul>
+
+                        <!-- Step 2 -->
+                        <p><strong>2. Determine Common Causes of Exit Code 2:</strong></p>
+                        <ul>
+                            <li><strong>Missing Dependencies:</strong> The build script failed because a package or library wasn't installed or found.</li>
+                            <li><strong>Compilation/Syntax Errors:</strong> The code itself has an error that prevents it from compiling.</li>
+                            <li><strong>Misconfigured Build Script:</strong> The command specified in the build configuration is incorrect or not found.</li>
+                        </ul>
+
+                        <!-- Step 3 -->
+                        <p><strong>3. Gather Necessary Information from the Customer:</strong></p>
+                        <ul>
+                            <li>The <strong>full, detailed build log</strong>.</li>
+                            <li>The <strong>specific build command</strong> they are running.</li>
+                            <li>The <strong>Node.js/runtime version</strong> or stack they are targeting.</li>
+                        </ul>
+
+                        <!-- Step 4 -->
+                        <p><strong>4. Verify Environment & Configuration:</strong></p>
+                        <ul>
+                            <li>Confirm the default environment for the customer's site type (e.g., is it Node.js?).</li>
+                            <li>Compare the customer's known configuration with the platform's expected setup (e.g., environment variables).</li>
+                        </ul>
+
+                        <!-- Step 5 -->
+                        <p><strong>5. Suggest Local Debugging/Minimal Reproduction:</strong></p>
+                        <p>Ask the customer to run the build <strong>locally</strong> on their machine to reproduce the failure and see the <strong>unfiltered error message</strong>.</p>
+
+                        <hr>
+
+
+                        <div class="p-4 mb-4 bg-light border rounded">
+                            <h3>💬 Customer-Facing First Response (Email)</h3>
+                            
+                            <p>The first response should be empathetic, acknowledge the issue, confirm the specific error, and clearly request the necessary information to proceed.</p>
+
+                            <blockquote class="blockquote p-3 border-start border-primary bg-white">
+                                <p>Hi [Customer Name],</p>
+
+                                <p>Thanks for reaching out about your build issue! I understand this can be frustrating, and I’m happy to help you get your site up and running again.</p>
+
+                                <p>Looking at your build logs, I see the process failed with a <strong>“Build script returned non-zero exit code: 2”</strong> error. This usually indicates that the build command ran into an issue, such as a missing dependency or a syntax error.</p>
+
+                                <p>Since your repository is private, I can’t access the code directly. To help pinpoint the issue, could you please provide:</p>
+
+                                <ol class="ps-3">
+                                    <li>The <strong>full build log</strong>, especially the lines just before the failure.</li>
+                                    <li>The <strong>build command</strong> you’re using (e.g., <code>npm run build</code> or <code>yarn deploy</code>).</li>
+                                    <li>The <strong>Node.js or runtime version</strong> configured for your project.</li>
+                                </ol>
+
+                                <p>Once I have this information, I can usually identify the root cause quickly.</p>
+
+                                <p>Best regards,</p>
+                                <p>[Your Name]</p>
+                            </blockquote>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q7Collapse" aria-expanded="false">
+                    <strong>7. How would you set up an http 301 status redirect from “/netlify/anything” on your site, to https://www.google.com/search?q=anything. Please provide the redirect formatting here. Now, how about a proxy redirect? Please add that proxy redirect rule directly to your site!</strong>
+                </button>
+            </h3>
+            <div id="q7Collapse" class="accordion-collapse collapse" data-bs-parent="#assessmentQnA">
+                <div class="accordion-body">
+                    <p class="mb-2"><strong>301 Redirect:</strong></p>
+                    <pre class="bg-light p-2 rounded">/netlify/:term  https://www.google.com/search?q=:term  301</pre>
+                    <p>
+                        This will redirect any <code>/netlify/anything</code> path to Google Search for <code>anything</code>. The <code>301</code> status ensures it’s a permanent redirect.
+                    </p>
+
+                    <p class="mb-2"><strong>Proxy Redirect (200 Status):</strong></p>
+                    <pre class="bg-light p-2 rounded">/netlify/*  /index.html  200</pre>
+                    <p>
+                        ✅ Note: This proxy redirect is active on the site. It supports client-side routing for SPA setups by serving <code>index.html</code> for every <code>/netlify/*</code> path while preserving the URL in the browser.
+                    </p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q8Collapse" aria-expanded="false">
+                    <strong>8. Please attempt to deploy a function on our service. This need not be complicated. It could be "Hello World". Note that failure to deploy is not failing the exercise! Whether you have trouble or not, please describe what you experienced and how you attempted to troubleshoot any issues you encountered.</strong>
+                </button>
+            </h3>
+            <div id="q8Collapse" class="accordion-collapse collapse" data-bs-parent="#assessmentQnA">
+                <div class="accordion-body">
+                    <p class="mb-2"><strong>Attempted Deployment:</strong></p>
+                    <pre class="bg-light p-2 rounded">export default function handler(req, res) {
+        res.status(200).send("Hello World");
+        }</pre>
+
+                    <p class="mb-2"><strong>Experience & Troubleshooting:</strong></p>
+                    <ul>
+                        <li>The deployment completed successfully, and testing the endpoint returned <code>"Hello World"</code> as expected.</li>
+                        <li>I checked the logs to ensure the function was recognized and looked for any warnings.</li>
+                        <li>Tested the endpoint in the browser and via <code>curl</code> to confirm consistent behavior.</li>
+                    </ul>
+
+                    <p><strong>Summary:</strong> Overall, it was straightforward. Reviewing logs and verifying the endpoint helped ensure the deployment worked as intended.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <div class="accordion-item">
+            <h3 class="accordion-header">
+                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#q9Collapse" aria-expanded="false">
+                    <strong>9. We understand you don't know anything about our internal procedures at this stage, but we want you to explain at a high level how you'd react to this situation: You receive a report of a severe security issue on www.netlify.com. You can't immediately confirm the report, so what steps might you take to investigate or substantiate the report? What might you say to the reporter, even though we haven't confirmed their assertion yet, that will instill confidence that our business is very concerned about security? You believe there is a reasonable chance the report is correct and the problem is very large and impactful. How might you escalate?</strong>
+                </button>
+            </h3>
+            <div id="q9Collapse" class="accordion-collapse collapse" data-bs-parent="#assessmentQnA">
+                <div class="accordion-body">
+                    <p><strong>High-Level Response to a Severe Security Report:</strong></p>
+
+                    <p>If I received a report of a severe security issue on <code>www.netlify.com</code>, my first priority would be to <strong>acknowledge the report and treat it seriously</strong>, even before confirming its validity. I would promptly thank the reporter for alerting us and assure them that the issue is being taken very seriously and will be investigated immediately. For example, I might say:</p>
+
+                    <blockquote class="p-2 bg-light border-start border-primary rounded">
+                        "Thank you for bringing this to our attention. We take security very seriously, and our team will begin investigating this report right away. We appreciate your diligence and will keep you updated as we learn more."
+                    </blockquote>
+
+                    <p><strong>Initial Investigation Steps:</strong></p>
+                    <ul>
+                        <li>Review available data such as logs and monitoring tools to identify any signs of suspicious activity.</li>
+                        <li>Attempt to reproduce the issue safely in a controlled environment.</li>
+                        <li>Document all findings from the report and any initial evidence discovered.</li>
+                    </ul>
+
+                    <p><strong>Escalation:</strong></p>
+                    <ul>
+                        <li>If the issue appears credible and impactful, escalate immediately to the security team and senior management to ensure a coordinated, high-priority response.</li>
+                    </ul>
+
+                    <p><strong>Ongoing Communication:</strong></p>
+                    <ul>
+                        <li>Keep the reporter informed at appropriate intervals, maintaining transparency without revealing sensitive internal details.</li>
+                    </ul>
+
+                    <p><strong>Overall Approach:</strong></p>
+                    <ul>
+                        <li>Treat the report as urgent and credible until proven otherwise.</li>
+                        <li>Protect users and systems by escalating appropriately and following structured investigation steps.</li>
+                        <li>Communicate professionally and reassure stakeholders that security is a top priority.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+</div>
+
+<!-- Technical Examples -->
+<div id="Technical Examples"class="container my-5">
+    <h2 class="text-center mb-5">Technical Examples</h2>
+
+  <!-- 1. Redirect Example -->
+  <div class="card mb-4">
+    <div class="card-body">
+      <h3 class="card-title">301 Redirect Example</h3>
+      <p>Redirects any path starting with <code>/netlify/:query</code> to Google search.</p>
+
+      <pre class="bg-dark text-white p-3 rounded">
+/netlify/:query   https://www.google.com/search?q=:query   301
+      </pre>
+
+      <div class="alert alert-primary mt-3">
+        <strong>Example:</strong><br>
+        Visiting <code>/netlify/cats</code> → Goes to Google Search for “cats”.
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Proxy Redirect -->
+  <div class="card mb-4">
+    <div class="card-body">
+      <h3 class="card-title">Proxy Redirect (200)</h3>
+      <p>Proxies any <code>/netlify/*</code> request to <code>/index.html</code>.</p>
+
+      <pre class="bg-dark text-white p-3 rounded">
+/netlify/*   /index.html   200
+      </pre>
+
+      <div class="alert alert-primary mt-3">
+        <strong>Example:</strong><br>
+        Request to <code>/netlify/hello</code> → Returns <code>index.html</code>.
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Hello World Function -->
+  <div class="card mb-4">
+    <div class="card-body">
+      <h3 class="card-title">Hello World Function</h3>
+      <p>Simple API endpoint that returns <strong>Hello World</strong>.</p>
+
+      <pre class="bg-dark text-white p-3 rounded">
+export default function handler(req, res) {
+  res.status(200).send("Hello World");
+}
+      </pre>
+
+      <div class="alert alert-primary mt-3">
+        <strong>Example:</strong><br>
+        GET <code>/api/hello</code> → Response: <strong>Hello World</strong>
+      </div>
+    </div>
+  </div>
+
+</div>
+
+
+
+</body>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</html>
